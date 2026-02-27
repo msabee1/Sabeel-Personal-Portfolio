@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Analyst Portfolio</title>
+    <meta name="description" content="Portfolio of a Data Analyst showcasing skills, projects, and experience.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Devicon -->
+    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Portfolio</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#certifications">Certifications & Badges</a></li>
+                <li><a href="#internships">Internships</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="container hero-content">
+            <h1 class="hero-title">Turning Data into <span class="highlight">Insights</span></h1>
+            <p class="hero-subtitle">Hi, I'm Muhammed Sabeel. A passionate Data Analyst transforming raw data into
+                actionable business solutions.</p>
+            <div class="hero-cta">
+                <a href="CV.pdf" class="btn primary-btn" download>Download CV</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container about-container">
+            <div class="about-text">
+                <h2 class="section-title">About Me</h2>
+                <p>Hello! I'm a dedicated Data Analyst with a knack for uncovering trends and insights within complex
+                    datasets. Currently a student, I have built a strong foundation in statistical analysis, data
+                    mining, and visualization.</p>
+                <p>My journey involves translating numbers into narratives that drive strategic decisions. I am
+                    proficient in using tools like SQL, Python, and Tableau to solve real-world problems.</p>
+                <div class="education">
+                    <h3>Education</h3>
+                    <div class="edu-item">
+                        <h4>Bachelor of Computer Applications (BCA)</h4>
+                        <p>Calicut University | Graduated: 2025</p>
+                    </div>
+                </div>
+
+            </div>
+            <div class="about-image">
+                <!-- User Image -->
+                <img src="pic1.jpg" alt="Muhammed Sabeel" class="profile-pic">
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Technical Skills</h2>
+            <div class="skills-icons"
+                style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; margin-top: 30px;">
+                <div class="skill-item">
+                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"
+                        alt="Python">
+                    <p>Python</p>
+                </div>
+                <div class="skill-item">
+                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg"
+                        alt="SQL">
+                    <p>SQL</p>
+                </div>
+                <!-- Power BI and Tableau might need custom logic or text if not in generic devicon set, checking common names. 
+                      Devicon has 'devicon-salesforce-plain' for tableau owned by salesforce? No, it has 'devicon-tableau-plain' in newer versions.
+                      Power BI is not always standard. I will check for 'devicon-azuresqldatabase-plain' or similar if needed, but for now I will try to use images or specific classes if known?
+                      Actually, Devicon usually adds them. 'devicon-hugo-plain' etc.
+                      Let's stick to using devicon classes that exist. 
+                      Python: devicon-python-plain
+                      SQL: devicon-mysql-plain (common proxy) or devicon-postgresql-plain
+                      Tableau: devicon-tableau-plain-wordmark (might not exist in older versions, butcdn is latest)
+                      Excel: devicon-canva-plain? No. 
+                      
+                      Wait, Devicon might NOT have Excel or Power BI icons standardly in the free set easily.
+                      Alternative: Use FontAwesome or SVG images.
+                      To be safe and ensure they appear, I will use text/emoji fallback OR local SVGs if I could download them.
+                      BUT I can't browse the web freely to download files to disk for valid user.
+                      
+                      BETTER STRATEGY: Use valid simple text/images OR try the classes and fallback. 
+                      Actually, for "Excel", "Power BI", "Tableau", I'll use standard images from valid public logos via URL if possible, OR just styled text boxes if icons fail? 
+                      
+                      No, the user wants ICONS.
+                      I will use the Devicon for Python and SQL.
+                      For Power BI, Tableau, Excel => I will use SVG code directly embedded in HTML to ensure it works without external dependencies failing visually.
+                -->
+                <!-- Re-evaluating: I will embed SVGs for high quality icons. -->
+
+                <div class="skill-item">
+                    <!-- Power BI SVG -->
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI">
+                    <p>Power BI</p>
+                </div>
+
+                <div class="skill-item">
+                    <!-- Tableau SVG -->
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Tableau_Logo.png" alt="Tableau">
+                    <p>Tableau</p>
+                </div>
+
+                <div class="skill-item">
+                    <!-- Excel SVG -->
+                    <img src="excel logo.jpg" alt="Excel">
+                    <p>Excel</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center">Certifications & Badges</h2>
+
+
+            <div class="certifications-grid">
+                <!-- Card 1 -->
+                <div class="certification-card">
+                    <div class="cert-image-wrapper">
+                        <img src="B Learn Certificate.jpg" alt="B Learn Certificate" class="cert-img">
+                    </div>
+                    <h3>Python With Data Analytics</h3>
+                    <p class="cert-issuer">B Learn Academy | 2025</p>
+                    <p class="cert-desc">6-month intensive course focusing on Python libraries (Pandas, NumPy) and data
+                        visualization.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="certification-card">
+                    <div class="cert-image-wrapper">
+                        <img src="ITI Certificate.png" alt="ITI Certificate" class="cert-img">
+                    </div>
+                    <h3>Computer Operator & Programming Assistant</h3>
+                    <p class="cert-issuer">National Trade Certificate (NTC) | 2022</p>
+                    <p class="cert-desc">1-year program under Directorate General of Training, Govt. of India.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="certification-card">
+                    <div class="cert-image-wrapper">
+                        <img src="AI Certificate.png" alt="AI Certificate" class="cert-img">
+                    </div>
+                    <h3>AI Appreciate & AI Aware</h3>
+                    <p class="cert-issuer">CBSE and Intel | 2025</p>
+                    <p class="cert-desc">Completed courses on Artificial Intelligence fundamentals conducted by CBSE and
+                        Intel.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Virtual Internships & Job Simulations Section -->
+    <section id="internships" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Virtual Internships & Job Simulations</h2>
+            <div class="internships-list">
+                <!-- Internship Card 1 -->
+                <div class="certification-card">
+                    <div class="cert-icon">
+                        <img src="Tata pic.png" alt="Tata Logo">
+                    </div>
+                    <div class="cert-content">
+                        <h3>Tata Data Visualisation: Empowering Business with Effective Insights Job Simulation on
+                            Forage</h3>
+                        <p class="cert-issuer">Tata | Forage</p>
+                        <ul class="cert-points">
+                            <li>Completed a simulation involving creating data visualizations for Tata Consultancy
+                                Services</li>
+                            <li>Prepared questions for a meeting with client senior leadership</li>
+                            <li>Created visuals for data analysis to help executives with effective decision making</li>
+                        </ul>
+                        <a href="TATA Data Visualization.pdf" target="_blank" class="cert-link">
+                            <i class="fas fa-file-pdf"></i> View Certificate
+                        </a>
+                    </div>
+                </div>
+                <!-- Internship Card 2 -->
+                <div class="certification-card">
+                    <div class="cert-icon">
+                        <img src="deloitte pic.png" alt="Deloitte Logo">
+                    </div>
+                    <div class="cert-content">
+                        <h3>Deloitte Australia Data Analytics Job Simulation on Forage</h3>
+                        <p class="cert-issuer">Deloitte | Forage</p>
+                        <ul class="cert-points">
+                            <li>Completed a Deloitte job simulation involving data analysis and forensic technology</li>
+                            <li>Created a data dashboard using Tableau</li>
+                            <li>Used Excel to classify data and draw business conclusions</li>
+                        </ul>
+                        <a href="Deloitte_completion_certificate.pdf" target="_blank" class="cert-link">
+                            <i class="fas fa-file-pdf"></i> View Certificate
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="Smartphone project pic.jpeg" alt="Smartphone Analysis"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="project-info">
+                        <h3>Smartphone Market Analysis</h3>
+                        <p>Analyzed global smartphone dataset to identify pricing strategies. Performed EDA and built a
+                            Power BI dashboard with KPI cards and dynamic slicers.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Power BI</span>
+                            <span>EDA</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="sales analysis pic.png" alt="Retail Sales Analysis"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="project-info">
+                        <h3>Retail Sales Analysis</h3>
+                        <p>Analyzed a retail sales dataset to uncover business insights, identify revenue trends, and
+                            evaluate product and regional performance. The project focused on transforming raw sales
+                            data into actionable insights using Excel and Power BI.</p>
+                        <div class="project-tech">
+                            <span>Excel</span>
+                            <span>Power BI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding bg-light">
+        <div class="container contact-container">
+            <h2 class="section-title text-center">Get In Touch</h2>
+            <p class="text-center contact-subtitle">Feel free to reach out for collaborations or opportunities.</p>
+
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <!-- Phone Card First -->
+                    <a href="tel:+919633294699" class="contact-card">
+                        <div class="icon-box">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="content-box">
+                            <h4>Phone</h4>
+                            <p>+91-9633294699</p>
+                        </div>
+                    </a>
+                    <!-- Email Card Second -->
+                    <a href="mailto:mohdsabeel10@gmail.com" class="contact-card">
+                        <div class="icon-box">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="content-box">
+                            <h4>Email</h4>
+                            <p>mohdsabeel10@gmail.com</p>
+                        </div>
+                    </a>
+                    <!-- LinkedIn Card Third -->
+                    <a href="https://www.linkedin.com/in/muhammed-sabeel-ok" target="_blank" class="contact-card">
+                        <div class="icon-box">
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                        <div class="content-box">
+                            <h4>LinkedIn</h4>
+                            <p>muhammed-sabeel-ok</p>
+                        </div>
+                    </a>
+                    <!-- GitHub Card Fourth -->
+                    <a href="https://github.com/msabee1" target="_blank" class="contact-card">
+                        <div class="icon-box">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <div class="content-box">
+                            <h4>GitHub</h4>
+                            <p>msabee1</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Data Analyst Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
